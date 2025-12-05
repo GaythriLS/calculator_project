@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Calculator</h2>
+        <input type="number" id="number1" placeholder="Enter First Number">
+        <input type="number" id="number2" placeholder="Enter Second Number">
+        <div class="btn-group">
+            <button onclick="add()">+</button>
+            <button onclick="subtract()">-</button>
+            <button onclick="multiply()">*</button>
+            <button onclick="divide()">/</button>
+        </div>
+        <h3>Square & Cube</h3>
+        <input type="number" id="singleNumber" placeholder="Enter Number">
+        <div class="btn-group">
+            <button onclick="square()">x²</button>
+            <button onclick="cube()">x³</button>
+        </div>
+        <h3 id="result">Result: —</h3>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
